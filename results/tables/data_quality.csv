@@ -1,0 +1,4 @@
+saham,baris,mulai,akhir,nilai_kosong,tanggal_duplikat,volume_nol,harga_nol_atau_negatif,return_ekstrem_>20%,gap_>5_hari,gap_terpanjang_hari
+BBCA,1665,2020-01-02,2026-11-27,0,0,2,0,0,10,12
+GOTO,1109,2022-04-11,2026-11-27,0,0,3,0,3,7,12
+TLKM,1665,2020-01-02,2026-11-27,0,0,1,0,0,10,12
