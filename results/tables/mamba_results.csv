@@ -1,0 +1,4 @@
+saham,model,RMSE,MAE,MAPE_%,DirAcc_%,Flat_days_%
+BBCA,Mamba,146.607,103.901,1.696,54.936,6.8
+GOTO,Mamba,1.086,0.548,1.491,63.415,75.449
+TLKM,Mamba,80.956,56.665,2.114,49.782,8.4
