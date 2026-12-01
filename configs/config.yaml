@@ -1,0 +1,12 @@
+tickers: ["BBCA.JK", "GOTO.JK", "TLKM.JK"]
+start_date: "2020-01-01"
+end_date: "2026-11-30"
+paths:
+  raw: "data/raw"
+  processed: "data/processed"
+window_size: 30
+split:
+  train: 0.70
+  val: 0.15
+  test: 0.15
+seed: 42

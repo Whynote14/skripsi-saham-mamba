@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+matplotlib
+yfinance
+pyyaml
+jupyter
+ipykernel
+python-dotenv
+tqdm
+torch
+

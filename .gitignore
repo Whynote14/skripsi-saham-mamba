@@ -1,0 +1,21 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# rahasia (API key)
+.env
+
+# data & model besar
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.pt
+*.pth
+*.ckpt
+
+# editor / OS
+.vscode/
+.DS_Store
