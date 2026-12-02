@@ -1,3 +1,9 @@
+backtest:
+  risk_free_annual: 0.05
+  trading_days: 245
+  buy_cost: 0.0015
+  sell_cost: 0.0025
+
 tickers: ["BBCA.JK", "GOTO.JK", "TLKM.JK"]
 start_date: "2020-01-01"
 end_date: "2026-11-30"
